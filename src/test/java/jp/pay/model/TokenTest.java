@@ -48,6 +48,7 @@ public class TokenTest extends BasePayjpTest {
 		assertEquals(Boolean.FALSE, token.getUsed());
 		assertEquals("card", token.getCard().getObject());
 		assertEquals(Boolean.FALSE, token.getCard().getIsJp());
+		assertEquals("prepaid", token.getCard().getFunding());
 	}
 
 	@Test
