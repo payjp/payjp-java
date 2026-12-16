@@ -108,6 +108,7 @@ public class ChargeTest extends BasePayjpTest {
 		assertEquals("+81301234567", ca.getPhone());
 		assertNull(ca.getThreeDSecureStatus());
 		assertTrue(ca.getIsJp());
+		assertNull(ca.getFunding());
 
 		assertEquals("Visa", ca.getBrand());
 	}
