@@ -55,6 +55,7 @@ public class Card extends ExternalAccount implements MetadataStore<Card> {
 	String phone;
 	String threeDSecureStatus;
 	Boolean isJp;
+	String funding;
 
 	public Card update(Map<String, Object> params)
             throws AuthenticationException, InvalidRequestException,
@@ -209,6 +210,10 @@ public class Card extends ExternalAccount implements MetadataStore<Card> {
 
 	public Boolean getIsJp() {
 		return isJp;
+	}
+
+	public String getFunding() {
+		return funding;
 	}
 
 }
